@@ -33,3 +33,5 @@ Compression Disabled, Decompression Fallback выключен, Threads выкл�
 Проверка на реальном телефоне не заявляется выполненной до подтверждения пользователя. Без DOM Overlay мобильные жесты в immersive AR недоступны; требуется совместимый браузер. Десктопный WebGL-просмотр не заменяет AR-тест.
 
 Источники: https://github.com/De-Panther/unity-webxr-export и https://github.com/someone-s/webxr-xri-toolkit-bridge .
+
+Лучи контроллеров скрыты до получения активного XR-контроллера с указанной рукой. Экранный touchscreen-ввод не включает лучи. При завершении или смене XR-сессии лучи снова скрываются; для отображения назначен материал Sprites/Default.

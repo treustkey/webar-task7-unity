@@ -26,7 +26,8 @@ public static class Task7Build {
  var so=new SerializedObject(AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/ProjectSettings.asset")[0]);var prop=so.FindProperty("activeInputHandler");if(prop!=null){prop.intValue=2;so.ApplyModifiedProperties();}
  EditorSceneManager.SaveScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene());
  PlayerSettings.productName="Task 7 - Interactive WebAR";
- BuildProject.Build();
+ FixRays.Build();
  }
 }
+
 
