@@ -1,0 +1,1 @@
+{"name":"ViewerSpace.Runtime","references":["Unity.XR.Interaction.Toolkit","Unity.InputSystem","WebXR","WebXR.XRITBridge"]}

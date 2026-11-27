@@ -1,0 +1,2 @@
+{"name":"ViewerSpace.Editor","references":["ViewerSpace.Runtime","WebXR","Unity.XR.Interaction.Toolkit","Unity.InputSystem","Unity.XR.Management","Unity.XR.Management.Editor"],"includePlatforms":["Editor"]}
+
